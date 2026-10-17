@@ -1,0 +1,4 @@
+- Checkout the matching version branch of https://github.com/MarlinFirmware/Marlin
+- From there, replace ./Marlin/Configuration.h ./Marlin/Configuration_adv.h with these configurations (symlinks work well)
+- Change default_envs = melzi_optimized in ./platformio.ini
+- Build using (e.g.) https://platformio.org/install/ide?install=vscode
